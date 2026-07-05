@@ -1,0 +1,71 @@
+ main h1 span{
+    color:#1E1B4B;
+ }
+ main h1{
+    text-align: center;
+    margin-top: 2.5rem;
+}
+main p{
+    font-size:1.5rem;
+    margin:2rem;
+    text-align: center;
+}
+main button{
+    padding:15px 3%;
+    margin: 10px;
+    border-radius: 10px;
+    background-color:#F5F5F5;
+    border-bottom: 2px solid #6366F1;
+    cursor: pointer;
+    animation:fadeUp 0.8s ease-out forwards;
+}
+.btn a {
+   text-decoration: none;
+   color:rgb(110, 50, 6);
+   font-size: 18px;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(20px)
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.hightLight{
+    position:relative;
+}
+.hightLight::after{
+    content:' ';
+    position: absolute;
+    left:0; bottom:-5px; height :4px;
+    background: #6366F1;
+    width:0;
+    animation: draw 2s forwards;
+}
+
+@keyframes draw{
+    to {
+        width:100%;
+    }
+}
+@media screen and (max-width:768px){
+    main h1{
+        font-size:1.5rem;
+    }
+    main p{
+        font-size:1rem;
+    }
+    main button{
+        padding:10px 2%;
+        margin: 5px;
+        border-radius: 5px;
+        background-color:#F5F5F5;
+        border-bottom: 2px solid brown;
+        cursor: pointer;
+    }
+}

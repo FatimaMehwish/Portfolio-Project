@@ -1,0 +1,74 @@
+.introduction{
+    display:grid;
+    grid-template-columns:2fr 2fr 1fr 1fr;
+    gap: 1rem;
+    padding:40px 5%;
+}
+.aboutHeading{
+    position:relative;
+}
+.aboutHeading::after{
+    content:' ';
+    position: absolute;
+    left:0; bottom:-5px; height :4px;
+    background: deepskyblue;
+    border-radius: 2px;
+    width:0;
+    animation: draw 2s forwards;
+}
+
+@keyframes draw{
+    to {
+        width:100%;
+    }
+}
+.AboutLargeCard{
+    background-color:#DCD7BF;
+    border: 1px solid #827148;
+    box-shadow: 1px 8px 10px 1px #827148;
+    padding:10px 0;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+}
+.AboutLargeCard h3{
+   margin-top: 20px ;
+   color:#1B2A4A;
+}
+.AboutSmallCard{
+    background-color:#DCD7BF;
+    border: 1px solid #827148;
+    box-shadow: 1px 8px 10px 1px #827148;
+    padding:12px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+}
+.introduction img{
+    width: 200px;
+    height: 150px;
+}
+.introduction p{
+    font-size:1rem;
+}
+
+
+@media screen and (max-width:768px){
+    .introduction{
+        grid-template-columns:2fr ;
+        box-shadow: 0 5px 15px black(0, 0, 0, 0.1);
+    }
+    .AboutLargeCard{
+        padding:12px 0; 
+    }
+    .introduction img{
+        width: 150px;
+        height: 100px;
+    }
+    .introduction p{
+        font-size:0.8rem;
+    }
+
+}
